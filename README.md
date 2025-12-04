@@ -1,16 +1,16 @@
-## Hi there 👋
+#Henrique Miguel
 
-<!--
-**HenriqueMiguel07/HenriqueMiguel07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##Sobre mim  
+Desenvolvedor em início de jornada, com foco em aprender e crescer constantemente. Atualmente estudo Java e sigo praticando Python — sempre buscando novos desafios e aprendizado contínuo.  
 
-Here are some ideas to get you started:
+## 🚀 Habilidades  
+[![Python](https://img.shields.io/badge/Python-000?style=for-the-badge&logo=python&logoColor=FFD43B)]()  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Aprendendo agora  
+[![Java](https://img.shields.io/badge/Java-000?style=for-the-badge&logo=openjdk&logoColor=white)]()  
+
+## 📂 Meus projetos / repositórios  
+Aqui vão alguns dos meus repositórios e projetos — sinta-se à vontade para explorar 👇  
+
+## 📫 Como me achar  
+- GitHub: [@HenriqueMiguel07](https://github.com/HenriqueMiguel07)  
